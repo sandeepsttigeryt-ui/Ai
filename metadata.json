@@ -1,0 +1,6 @@
+{
+  "name": "CUTE AI",
+  "description": "Voice-first futuristic AI assistant with animated anime companions, multi-provider AI, dynamic edge lighting, and floating Dynamic Island mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">CUTE AI</string>
+    <string name="subtitle_assistant">AI ASSISTANT</string>
+    <string name="greeting_hello">Hello!</string>
+    <string name="greeting_prompt">How can I help you today?</string>
+    <string name="wake_response">Hello! How can I help you?</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_chat">Chat</string>
+    <string name="nav_voice">Voice</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_settings">Settings</string>
+    <string name="hint_type_message">Type a message…</string>
+    <string name="cd_send_message">Send message</string>
+    <string name="cd_voice_assistant">Activate voice assistant</string>
+    <string name="cd_ai_core">CUTE AI Core</string>
+    <string name="cd_settings">Settings</string>
+    <string name="cd_status_panel">Assistant status</string>
+    <string name="cd_switch_companion">Switch AI Core and Anime Companion</string>
+    <string name="keystore_security_notice">API keys and OAuth tokens are encrypted locally using Android Keystore (AES-256-GCM). Note: Credentials stored client-side on any mobile device can potentially be extracted if the device is compromised or rooted; client-side storage does not provide absolute protection.</string>
+</resources>
